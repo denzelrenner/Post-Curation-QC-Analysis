@@ -87,6 +87,7 @@ conda install conda-forge::graphviz
 ### <ins>Example Run Script</ins>
 Below is an example script for running the pipeline.
 
+```
 #!/bin/bash
 
 # source and actiavte envs
@@ -146,3 +147,4 @@ cd $SNAKEFILE_DIR
 snakemake -p --executor slurm --directory $OUTPUT_DIR --jobs 10 --cores $threads --latency-wait 100 --restart-times 2 --sdm conda --conda-frontend conda
 
 conda deactivate
+```
