@@ -84,6 +84,18 @@ pip install snakemake-executor-plugin-slurm==2.6.0
 conda install conda-forge::graphviz
 ```
 
+### <ins> Cloning the repo </ins>
+The workflow uses other tools from github as submodules. When this repo is cloned, we also need to add those submodules as well.
+
+```
+# clone the post curation pipeline repo
+git clone
+
+# init the submodules 
+git submodule init
+git submodule update
+```
+
 ### <ins>Example Run Script</ins>
 Below is an example script for running the pipeline.
 
