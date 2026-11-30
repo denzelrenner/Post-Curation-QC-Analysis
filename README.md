@@ -85,11 +85,11 @@ conda install conda-forge::graphviz
 ```
 
 ### <ins> Cloning the repo </ins>
-The workflow uses other tools from github as submodules. When this repo is cloned, we also need to add those submodules as well.
+The workflow uses other tools from github as submodules. When this repo is cloned, we also need to init those submodules as well.
 
 ```
 # clone the post curation pipeline repo
-git clone
+git clone https://github.com/denzelrenner/Post-Curation-QC-Analysis.git
 
 # init the submodules 
 git submodule init
