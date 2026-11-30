@@ -164,7 +164,13 @@ conda deactivate
 The most important directory from the pipeline is {OUTPUTDIR}/{population}/s2_rename_reorient_fastas/{population}_Haplome{1:ploidy}. It contains the renamed, and reoriented fasta files.
 
 ### <ins>Example Pipeline DAG</ins>
+Below are some dags showing what the pipeline does.
 
 ## Diploid
+![description](dags/diploid_example.pdf)
 
 ## Polyploid
+![description](dags/polyploid_example.pdf)
+
+## Rulegraph
+![description](dags/diploid_rulegraph_example.pdf)
