@@ -160,3 +160,11 @@ snakemake -p --executor slurm --directory $OUTPUT_DIR --jobs 10 --cores $threads
 
 conda deactivate
 ```
+### <ins>Expected Output</ins>
+The most important directory from the pipeline is {OUTPUTDIR}/{population}/s2_rename_reorient_fastas/{population}_Haplome{1:ploidy}. It contains the renamed, and reoriented fasta files.
+
+### <ins>Example Pipeline DAG</ins>
+
+## Diploid
+
+## Polyploid
