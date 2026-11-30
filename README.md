@@ -167,12 +167,11 @@ The most important directory from the pipeline is {OUTPUTDIR}/{population}/s2_re
 Below are some dags showing what the pipeline does.
 
 ## Diploid
-<img width="2000" height="1067" src="dags/diploid_example.pdf" />
-
+<img width="2000" height="1067" src="dags/diploid_example.png" />
 
 
 ## Polyploid
-![description](dags/polyploid_example.pdf)
+<img width="2000" height="1067" src="dags/polyploid_example.png" />
 
 ## Rulegraph
-![description](dags/diploid_rulegraph_example.pdf)
+<img width="2000" height="1067" src="dags/rulegraph_example.png" />
