@@ -68,6 +68,9 @@ The workflow needs to be provided some environmental variables.
 
 `ANALYSIS_NAME` : The name you want to give the analysis. Some output files will have this name prepended onto them
 
+## <ins>Running The Workflow</ins>
+Instructions on how to run the workflow
+
 ### <ins> Installing Snakemake </ins>
 The workflow uses a specific version of snakemake (8.18.2). Below are instructions on how to install the correct version of snakemake (and associated packages) such that the workflow can be run with SLURM.
 ```
@@ -160,6 +163,13 @@ snakemake -p --executor slurm --directory $OUTPUT_DIR --jobs 10 --cores $threads
 
 conda deactivate
 ```
+### <ins>Example Command To Run The Script</ins>
+There is no need to submit the script as a batch job. Instead we can use `nohup` and `&` to allow snakemake to run as a background process and persist even when you logout of a node.
+
+```
+nohup ./example_script.sh > nohup.out 2>&1 &
+```
+
 ### <ins>Expected Output</ins>
 The most important directory from the pipeline is {OUTPUTDIR}/{population}/s2_rename_reorient_fastas/{population}_Haplome{1:ploidy}. It contains the renamed, and reoriented fasta files.
 
