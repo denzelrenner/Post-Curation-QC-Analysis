@@ -68,7 +68,7 @@ The workflow needs to be provided some environmental variables.
 
 `ANALYSIS_NAME` : The name you want to give the analysis. Some output files will have this name prepended onto them
 
-## <ins>Running The Workflow</ins>
+## Running The Workflow
 Instructions on how to run the workflow
 
 ### <ins> Installing Snakemake </ins>
@@ -167,7 +167,7 @@ conda deactivate
 There is no need to submit the script as a batch job. Instead we can use `nohup` and `&` to allow snakemake to run as a background process and persist even when you logout of a node.
 
 ```
-nohup ./example_script.sh > nohup.out 2>&1 &
+nohup ./example_script.sh > nohup.log 2>&1 &
 ```
 
 ### <ins>Expected Output</ins>
